@@ -4,7 +4,7 @@ Common Lisp GIF library
 
 |---------+----------------------------------------|
 | source  | git:https://github.com/xach/skippy.git |
-| commit  | e456210                                |
+| commit  | d8eba87                                |
 | systems | skippy                                 |
 |---------+----------------------------------------|
   
